@@ -1,0 +1,3 @@
+Become a professional digital marketer by doing this comprehensive Digital Marketing Course offered by A2N Academy. Our Google-certified trainers recruited by the academy are industry experts who will train you right from the basics of the digital marketing course. We will steadily train you about the intricacies of digital marketing and assist you to get placed in reputed IT firms across the globe.
+
+https://www.a2nacademy.com/course/digital-marketing-course
